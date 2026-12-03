@@ -1,0 +1,7 @@
+
+# Local environment and credentials
+.venv/
+.env
+.env.*
+__pycache__/
+*.log
