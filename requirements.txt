@@ -9,3 +9,7 @@ idna==3.20
 multidict==7.2.1
 propcache==0.5.4
 yarl==1.25.1
+
+
+//run bots
+//python bridge/bots.py
